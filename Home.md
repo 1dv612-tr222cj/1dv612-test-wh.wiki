@@ -1,3 +1,3 @@
 Welcome to the 1dv612-test-wh wiki!
 
-This is test no.: 5
+This is test no.: 6
